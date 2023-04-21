@@ -3,6 +3,7 @@
 <div>
 <h3>[T.P] Recipe Book 작업 일지</h3>
 <p>Recipe Book 프로젝트의 작업 내용들을 기록해두는 페이지입니다.</p>
+<hr/>
 웹 페이지 링크 ▶ <a href="https://rayched.github.io/Recipe-Book/">Recipe Book</a><br/>
 제작자 개인 블로그 링크 ▶ <a href="https://rclogstorage.tistory.com/">개발 공부 노트(Tistory)</a>
 </div>
