@@ -11,11 +11,10 @@
 <div>
 <h4>1일차 작업 내용</h4>
 <h4>작업 일: 2023.04.21 - 금요일</h4>
-<p>
-작업 내용: Recipe Book 프로젝트의 기본 골자를 만들고 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-내 컴퓨터의 Project와 Github 원격 저장소를 연결해둠. (사전 작업)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-웹 페이지 하단에 작업 일자 및 작업 일지 바로가기 링크를 추가함.
-</p>
+<br/>
+<p><b>[작업 내용]</b></p>
+<ul>
+<li>웹 페이지 기본 뼈대 제작, Git 저장소 연결</li>
+<li>웹 페이지 하단 작업 일자 및 작업 일지 바로가기 링크 추가</li>
+</ul>
 </div>
