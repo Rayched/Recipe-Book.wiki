@@ -3,9 +3,9 @@
 <div>
 <h3>[T.P] Recipe Book 작업 일지</h3>
 <p>Recipe Book 프로젝트의 작업 내용들을 기록해두는 페이지입니다.</p>
+<a href="https://rayched.github.io/Recipe-Book/">Recipe Book</a>
 </div>
 <hr/>
-<br/>
 <div>
 <h4>1일차 작업 내용</h4>
 <h4>작업 일: 2023.04.21 - 금요일</h4>
