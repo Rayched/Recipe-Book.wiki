@@ -11,7 +11,7 @@
 <h4>작업 일: 2023.04.21 - 금요일</h4>
 <p>
 작업 내용: Recipe Book 프로젝트의 기본 골자를 만들고 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 내 컴퓨터의 Project와 Github 원격 저장소를 연결해둠. (사전 작업)
 </p>
 </div>
